@@ -13989,7 +13989,8 @@
         /* 1603 */ "Dracaene Sunbringer",
         /* 1651 */ "Kafka",
         /* 1661 */ "Robin",
-        /* ???? */ "The Storyteller",
+        /* 1671 */ "Cecilia \"Cersea\" Lorei",
+        /* 1691 */ "Hugie Hermond",
 
         // Other than ZZZ players who might contribute here (as with the below),
         // currently have no source better than Fandom for NPC names. 😑
@@ -14000,7 +14001,6 @@
         "Coco",
         "Elfy",
         "Orchidea",
-        "Cecilia \"Cersea\"",
         "Sweety",
 
         // Important NPCs
@@ -14010,6 +14010,12 @@
         "Sarah Floren",
         "Colonel Isolde",
         "Orpheus \"Magus\" Magnusson",  // Technically playable.
+        "Carol Arna",
+        "Munie Hermond",
+        "Dulcie Loppett",
+        "Selene Flint",
+        "Misty \"Jinni\"",
+        "The Storyteller", // May be playable in the future, but is currently an NPC.
     ],
     "Zero no Tsukaima": [
         "Agnès Chevalier de Milan",
