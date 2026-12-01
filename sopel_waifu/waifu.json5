@@ -8714,6 +8714,54 @@
         // "Moro",  // talking wolf; skip
         "Toki",
     ],
+    "Monster": [
+        "Eva Heinemann",
+        "Nina Fortner",
+        "Lotte Frank",
+        "Nise Margot",
+        "Angelika",
+        // "Anna Liebert",  // guise of Nina Fortner
+        "Ayse",
+        "Barbara",
+        "Charlotte",
+        "Coletta",
+        "Edda",
+        "Elna",
+        "Elza",
+        "Franka",
+        "Futago no Haha",
+        "Helene",
+        "Hesse-fujin",
+        "Hillman-fujin",
+        "Ilsa",
+        // "Inge",  // looks like a child, so skip
+        "Jarka",
+        "Liebert-fujin",
+        "Margot Langer",
+        // "Martin no Haha",  // not sure what to make of this one, there are two without "guise" relationship
+        "Meres",
+        "Miboujin",
+        "Min",
+        // "Moto Tsuma",  // generic, "ex-wife"
+        "Nina no Haha",
+        // "Obasan",  // generic "old woman"
+        // "Onna",  // generic "woman"
+        "Petra",
+        "Pionyr",
+        // "Reporter",  // generic
+        "Rosemary",
+        "Runge no Musume",
+        "Runge no Tsuma",
+        // "Shisho",  // generic "librarian"
+        // "Shoufu",  // generic "prostitute"
+        // "Shoujo",  // generic
+        // "Shounen no Haha",  // generic "boy's mother", which boy?
+        // "Soujifu",  // generic "cleaning woman"
+        "Suk no Haha",
+        "Suleiman",
+        "Tun",
+        "Vietnam-jin Joi",
+    ],
     "Monster Musume no Iru Nichijou": [
         "Rachnera \"Rachnee\" Arachnera",
         "Lala",
