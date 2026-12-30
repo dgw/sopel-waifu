@@ -4794,6 +4794,90 @@
         "Stale no Haha",
         // Followed by a second season that hasn't aired yet (as of March 2026)
     ],
+    "High School DxD": [
+        "Rias Gremory",
+        "Asia Argento",
+        "Himejima Akeno",
+        "Toujou Koneko",
+        "Byurent",
+        "Grayfia Lucifuge",
+        "Hanabira Rider Pink",
+        "Hanakai Momo",
+        // "Iru",  // "child" tag, skip
+        "Isabella",
+        "Issei no Haha",
+        "Karawana",
+        "Karlamine",
+        "Katase",
+        "Kusaka Reya",
+        "Li",  // "real cat ears" tag, hnng
+        "Marion",
+        "Meguri Tomoe",
+        "Mihae",
+        "Mira",
+        "Murayama",
+        "Mytel",
+        // "Neru",  // "child" tag, skip
+        "Ni",  // "real cat ears" tag, hnng
+        "Nimura Ruruko",
+        "Ravel Phoenix",
+        "Reinare",
+        "Shinra Tsubaki",
+        "Shitori Souna",
+        "Shuriya",
+        "Siris",
+        "Susan",  // tentatively... not much info on the character page
+        "Undine",  // ditto, tentative 'cuz not much info
+        "Viser",
+        "Xuelan",
+        "Yubella",
+        "Yura Tsubasa",
+        // Next: High School DxD OAD
+    ],
+    "High School DxD Born": [
+        // Previous: High School DxD New
+        // Skipped: High School DxD New: Teishi Kyoushitsu no Vampire - Oppai, Tsutsumimasu!
+        "Kuroka",
+        "Rossweisse",
+        "Himejima Shuri",
+        "Seegvaira Agares",
+        "Venelana Gremory",
+        // Skip: High School DxD Born: Yomigaeranai Fushichou
+        // No eligible characters.
+        // Next: High School DxD Hero
+    ],
+    "High School DxD Hero": [
+        // Previous: High School DxD Born
+        // Skipped: High School DxD Born: Yomigaeranai Fushichou
+        "Kunou",
+        "Coriana Andrealphus",
+        "Elsha",
+        "Jeanne",
+        "Kuisha Abaddon",
+        "Le Fay Pendragon",
+        "Lirenkus's Kaasan",  // Why is this not "Lirenkus no Haha"? Who knows!
+        "Misura",
+        "Ravel no Haha",
+        "Yasaka",
+        // Next: Highschool of the Dead
+    ],
+    "High School DxD New": [
+        // Previous: High School DxD OAD
+        "Kiryuu Aika",
+        "Shidou Irina",
+        "Xenovia",
+        "Katerea Leviathan",  // official name "Cattleya", several other series use that spelling, hmm
+        "Ophis",
+        "Serafall Leviathan",
+        // Skip: High School DxD New: Teishi Kyoushitsu no Vampire - Oppai, Tsutsumimasu!
+        // No eligible characters; Eros-gami is an "imaginary person" with no gender
+        // Next: High School DxD Born
+    ],
+    "High School DxD OAD": [
+        // Previous: High School DxD
+        "Mika",
+        // Next: High School DxD New
+    ],
     "Highschool of the Dead": [
         "Busujima Saeko",
         "Maresato \"Munchkin, Alice\" Arisu",
