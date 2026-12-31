@@ -10003,6 +10003,36 @@
         // "Owner",  // super generic, nope
         "Suzunomiya Yuka",
     ],
+    "Rosario to Vampire": [
+        // also "Rosario + Vampire"
+        "Akashiya Moka",
+        "Ura Moka",  // technically a "guise of" Akashiya but I think listing them both is justified in this case
+        "Kurono Kurumu",
+        "Nekonome Shizuka",
+        "Sendou Yukari",
+        "Shirayuki Mizore",
+        "Toujou Rubi",
+        "Aono Kasumi",
+        "Aono Kyouko",
+        "Chouno Shijimi",
+        "Deshi Deshiko",
+        "Ichinose Tamao",
+        "Kagome Ririko",
+        "Keito",
+        "Mizuno Sumae",
+        "Oniyama Tonko",
+    ],
+    "Rosario to Vampire Capu2": [
+        "Shuzen Kokoa",
+        "Apsara-sensei",
+        "Komiya Haha",
+        "Kurono Ageha",
+        "Lilith",  // not explicitly listed on AniDB; a fairy spirit who inhabits the mirror, "Lilith no Kagami"
+        // "Lilith no Kagami",  // AniDB is being weird here, listing the mirror as a character but not the spirit inhabiting it
+        "Sendou Fujiko",
+        "Shirayuki Tsurara",
+        "Yakumaru Mako",
+    ],
     "Runway de Waratte": [
         "Fujito Chiyuki",
         "Ayano Mai",
